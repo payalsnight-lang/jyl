@@ -1,0 +1,96 @@
+<html>
+    <head>
+        <title></title>
+        <link rel="stylesheet" href="stye.css">
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active"href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Deals</a>
+            <a href="#">About_us</a>
+            <a href="contact.html">Contact_us</a>
+            </div>
+            <div class="heading">
+                <h1>Welcome to my Pizza Shop</h1>
+                <p>Delicious Pizzas</p>
+                <p>Visit our Full Menu</p>
+                </div>
+                <div class="slider">
+                    <img class="myslides" src="tete.PNG" style="width:100%">
+                    <img class="myslides" src="12.PNG">
+                    <img class="myslides" src="13.PNG">
+                    <img class="myslides" src="14.PNG">
+                    <img class="myslides" src="16.PNG">
+                    <img class="myslides" src="b.PNG">
+                    <img class="myslides" src="n.PNG">
+
+                    
+                    
+                    </div>
+
+                    <main class="pizzas">
+
+                        <h2 class="saucy">Our Shefs Special</h2>
+                        <div class="Pizza-grid">
+                           
+                             <div class="pizza-card">
+                            <div class="image-placeholder"><img src="n.PNG"></div>
+                            <h3>cheeze pizza</h3>
+                            <p>Spicy,Cheezy,Saucy,Larger</p>
+                            <div class="Pizza-footer">
+                                <span class="price">Rs.1500</span>
+                                <button class="order-btn">Add to cart</button>
+                                </div>
+                                </div>
+                                 <div class="pizza-card">
+                            <div class="image-placeholder"><img src="b.PNG"></div>
+                            <h3>Spicy pizza</h3>
+                            <p>so Spicy,Cheezy,Saucy,Small</p>
+                            <div class="Pizza-footer">
+                                <span class="price">Rs.1000</span>
+                                <button class="order-btn">Add to cart</button>
+                                </div>
+                                </div>
+                                      <div class="pizza-card">
+                            <div class="image-placeholder"><img src="11.PNG"></div>
+                            <h3>tikka pizza</h3>
+                            <p>tikka,Cheezy,Saucy,Medium</p>
+                            <div class="Pizza-footer">
+                                <span class="price">Rs.1200</span>
+                                <button class="order-btn">Add to cart</button>
+                                </div>
+                                </div>
+                                </div>
+                                
+
+                                
+                    <footer>
+                        @ All copyrights Reserved by Jodat Ali
+                    </footer>
+                    <script>
+                        var myIndex = 0;
+                        
+                        function carousal(){
+                            var i;
+
+                            var x = document.getElementsByClassName("myslides");
+
+                            for (i = 0; i < x.length; i++){
+                                x[i].style.display = "none";
+                            }
+                            myIndex++;
+
+                            if (myIndex > x.length) {
+                                myIndex = 1;
+                            }
+
+                            x[myIndex - 1].style.display="block";
+                            setTimeout(carousal, 3000);
+                            
+                        }
+                        carousal();
+                    </script>
+
+    </body>
+</html>
